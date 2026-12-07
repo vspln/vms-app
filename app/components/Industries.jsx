@@ -74,6 +74,7 @@ export default function Industries() {
               >
                 <div className="process-card">
                   <span className="step-badge">{industry.number}</span>
+                  <div className="dotted-line"></div>
                   <Image
                     src={industry.image}
                     alt={industry.alt}

@@ -40,7 +40,7 @@ export default function Navbar() {
           <span className="navbar-toggler-icon"></span>
         </button>
         <div
-          className={`collapse navbar-collapse justify-content-end ${
+          className={`collapse navbar-collapse justify-content-center ${
             menuOpen ? "show" : ""
           }`}
         >
@@ -85,7 +85,16 @@ export default function Navbar() {
                 AI & DATA
               </Link>
             </li>
-            <li
+            <li className="nav-item">
+              <Link
+                className={`nav-link ${isActive("/solutions") ? "active" : ""}`}
+                href="/solutions"
+                onClick={closeMenu}
+              >
+                SOLUTIONS
+              </Link>
+            </li>
+            {/* <li
               className={`nav-item dropdown ${isSolutionsActive ? "active" : ""}`}
             >
               <button
@@ -97,13 +106,6 @@ export default function Navbar() {
               >
                 SOLUTIONS
               </button>
-              {/* <button
-                className="nav-link dropdown-toggle border-0 bg-transparent"
-                onClick={() => setSolutionsOpen(!solutionsOpen)}
-                aria-expanded={solutionsOpen}
-              >
-                SOLUTIONS
-              </button> */}
               <ul
                 className={`dropdown-menu border-0 shadow-sm ${
                   solutionsOpen ? "show" : ""
@@ -143,7 +145,7 @@ export default function Navbar() {
                   </Link>
                 </li>
               </ul>
-            </li>
+            </li> */}
           </ul>
         </div>
       </div>

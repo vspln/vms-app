@@ -103,7 +103,7 @@ export default function Footer() {
             </Reveal>
           </div>
         </div>
-        <div className="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex flex-wrap justify-content-between align-items-center gap-3 small">
+        {/* <div className="border-top border-secondary border-opacity-25 mt-5 pt-4 d-flex flex-wrap justify-content-between align-items-center gap-3 small">
           <div className="d-flex flex-wrap gap-3">
             <a
               className="text-uppercase text-white-50 fw-semibold"
@@ -127,7 +127,7 @@ export default function Footer() {
             <a href="#">Terms of Use</a>
             <span>Copyright © 2022 Velocis Systems Pvt. Ltd.</span>
           </div>
-        </div>
+        </div> */}
       </div>
     </footer>
   );

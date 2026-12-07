@@ -213,16 +213,21 @@ a {
     box-shadow 0.35s ease,
     background 0.35s ease,
     color 0.35s ease;
+  border-color: var(--border-soft);
 }
 .service-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 18px 40px rgba(12, 117, 135, 0.14);
   background: linear-gradient(135deg, #094754 0%, #0d5f6e 100%);
-  color: #ffffff;
+  /* color: #ffffff; */
   border-color: transparent;
+  background: #eaf4f5;
+  border-color: var(--primary-teal-light);
+  transform: translateY(-4px);
+  box-shadow: 0 8px 22px #0c758714;
 }
 .service-card:hover .text-muted-custom {
-  color: #c9e4e9 !important;
+  /* color: #c9e4e9 !important; */
 }
 .icon-box-sq {
   width: 54px;
@@ -241,7 +246,7 @@ a {
 }
 .service-card:hover .icon-box-sq {
   background-color: rgba(255, 255, 255, 0.15);
-  color: #ffffff;
+  /* color: #ffffff; */
 }
 .platinum-badge-text {
   font-size: 0.75rem;
@@ -281,6 +286,14 @@ a {
   border-radius: 9999px;
   z-index: 2;
   transition: opacity var(--transition-fast);
+}
+.dotted-line {
+  border-left: 2px dashed #fff;
+  height: 205px;
+  position: absolute;
+  top: 40px;
+  left: 36px;
+  z-index: 1;
 }
 .process-card .caption-bar {
   position: relative;
@@ -361,7 +374,7 @@ a {
   overflow: hidden;
   min-height: 380px;
 }
-.dot-grid {
+/* .dot-grid {
   position: absolute;
   width: 140px;
   height: 70px;
@@ -373,7 +386,7 @@ a {
   );
   background-size: 14px 14px;
   pointer-events: none;
-}
+} */
 .tech-card {
   background-color: #ffffff;
   border-radius: 12px;
@@ -638,6 +651,16 @@ footer a:hover {
     width: 48%;
     min-width: 48%;
     padding: 18px;
+  }
+  .col-stagger-1,
+  .col-stagger-2,
+  .col-stagger-3,
+  .col-stagger-4,
+  .col-stagger-5,
+  .col-stagger-6,
+  .col-stagger-7,
+  .col-stagger-8 {
+    margin-top: auto;
   }
 }
 @media (max-width: 768px) {
@@ -933,4 +956,18 @@ footer a:hover {
     right: auto;
     width: 35px;
   }
+}
+/**/
+.fullpage-container {
+  height: 100vh;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+.fullpage-section {
+  min-height: 100vh;
+  height: auto;
+  scroll-snap-align: start;
+}
+.hero-section {
+  min-height: calc(100vh - 70px);
 }

@@ -55,7 +55,7 @@ export default function Skills() {
         </p>
         <div className="d-flex align-items-center justify-content-center py-4 px-2 position-relative">
           <div
-            className="d-flex flex-nowrap justify-content-center align-items-start gap-3 gap-md-4 overflow-x-auto py-3 px-3 w-100"
+            className="d-flex flex-wrap flex-lg-nowrap justify-content-center align-items-start gap-3 gap-md-4 overflow-x-auto py-3 px-3 w-100"
             style={{ maxWidth: "1360px" }}
           >
             {Array.from({ length: 8 }, (_, columnIndex) => (

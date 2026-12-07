@@ -34,7 +34,7 @@ export default function Contact() {
     <section className="py-5 bg-white border-top" id="contact">
       <div className="container py-lg-4">
         <div className="row g-5">
-          <div className="col-lg-3">
+          <div className="col-lg-3 overflow-x-hidden">
             <Reveal direction="left">
               <h2 className="display-6 fw-bold mb-2 contact-heading-teal">
                 Get in touch
@@ -52,7 +52,7 @@ export default function Contact() {
               </a>
             </Reveal>
           </div>
-          <div className="col-lg-9">
+          <div className="col-lg-9 overflow-x-hidden">
             <Reveal direction="right" delay={0.15}>
               <form onSubmit={handleSubmit}>
                 <div className="row g-4">

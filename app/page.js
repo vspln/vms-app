@@ -8,12 +8,26 @@ export default function Home() {
   return (
     <>
       <main>
-        <Hero />
-        <Services />
-        <Industries />
-        <Skills />
-        <CaseStudies />
-        <Contact />
+        <div className="fullpage-container">
+          <section className="fullpage-section">
+            <Hero />
+          </section>
+          <section className="fullpage-section">
+            <Services />
+          </section>
+          <section className="fullpage-section">
+            <Industries />
+          </section>
+          <section className="fullpage-section">
+            <Skills />
+          </section>
+          <section className="fullpage-section">
+            <CaseStudies />
+          </section>
+          <section className="fullpage-section">
+            <Contact />
+          </section>
+        </div>
       </main>
     </>
   );
