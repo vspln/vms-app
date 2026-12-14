@@ -2,7 +2,7 @@ import Reveal from "./Reveal";
 const services = [
   {
     icon: "bi-grid-3x3-gap-fill",
-    title: "Liferay Portals",
+    title: "Portal Development",
     description:
       "Enterprise-grade digital experience platforms for unified internal and external communications.",
     partner: true,
@@ -15,7 +15,7 @@ const services = [
   },
   {
     icon: "bi-gear-wide-connected",
-    title: "Modernization",
+    title: "Application Modernization",
     description:
       "Transform legacy architectures into cloud-native, microservices-driven agile environments.",
   },
@@ -40,8 +40,8 @@ const services = [
 ];
 export default function Services() {
   return (
-    <section className="py-5 my-lg-4" id="what-we-do">
-      <div className="container py-4">
+    <section className="py-2 my-lg-2" id="what-we-do">
+      <div className="container py-2">
         <div className="row align-items-end mb-5">
           <div className="col-lg-6 mb-3">
             <div className="pill-badge mb-3">What We Do</div>

@@ -29,8 +29,8 @@ const projects = [
 export default function CaseStudies() {
   const [activeIndex, setActiveIndex] = useState(0);
   return (
-    <section className="py-5 my-lg-4">
-      <div className="container py-4">
+    <section className="py-2 my-lg-2">
+      <div className="container py-2">
         <div className="d-flex justify-content-between align-items-end mb-4">
           <div>
             <div className="pill-badge mb-2">Case Study</div>

@@ -9,24 +9,24 @@ export default function Home() {
     <>
       <main>
         <div className="fullpage-container">
-          <section className="fullpage-section">
+          <div className="fullpage-section">
             <Hero />
-          </section>
-          <section className="fullpage-section">
+          </div>
+          <div className="fullpage-section">
             <Services />
-          </section>
-          <section className="fullpage-section">
+          </div>
+          <div className="fullpage-section">
             <Industries />
-          </section>
-          <section className="fullpage-section">
+          </div>
+          <div className="fullpage-section">
             <Skills />
-          </section>
-          <section className="fullpage-section">
+          </div>
+          <div className="fullpage-section">
             <CaseStudies />
-          </section>
-          <section className="fullpage-section">
+          </div>
+          <div className="fullpage-section">
             <Contact />
-          </section>
+          </div>
         </div>
       </main>
     </>

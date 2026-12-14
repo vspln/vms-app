@@ -52,8 +52,8 @@ const industries = [
 ];
 export default function Industries() {
   return (
-    <section className="py-5" id="digital-platforms">
-      <div className="container py-lg-4">
+    <section className="py-2" id="digital-platforms">
+      <div className="container py-lg-2">
         <div className="text-center mb-5">
           <span className="fw-bold text-uppercase small tracking-wide process-heading-badge">
             Our Process

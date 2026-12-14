@@ -1,6 +1,7 @@
 "use client";
 import Reveal from "../components/Reveal";
 import Link from "next/link";
+import TagCloud from "../components/TagCloud/TagCloud";
 const services = [
   {
     icon: "bi-window-stack",
@@ -59,7 +60,7 @@ export default function EnterpriseIT() {
   return (
     <>
       <main>
-        <section className="hero-section">
+        {/* <section className="hero-section">
           <div className="container">
             <Reveal direction="up">
               <span className="hero-subtitle text-uppercase fw-bold">
@@ -79,7 +80,8 @@ export default function EnterpriseIT() {
               </Link>
             </Reveal>
           </div>
-        </section>
+        </section> */}
+        <TagCloud />
         <section className="py-5 my-lg-4">
           <div className="container py-4">
             <div className="row align-items-center g-5">
@@ -118,6 +120,38 @@ export default function EnterpriseIT() {
             </div>
           </div>
         </section>
+        <div className="container py-4">
+          <div className="row align-items-center g-5">
+            <div className="col-lg-12">
+              <div className="row g-3">
+                <div className="col-md-4">
+                  <div className="about-capability">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>
+                      <Link href="/solutions/cloud-devops">Cloud DevOps</Link>
+                    </span>
+                  </div>
+                </div>
+                <div className="col-md-4">
+                  <div className="about-capability">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>
+                      <Link href="/solutions/cybersecurity">Cybersecurity</Link>
+                    </span>
+                  </div>
+                </div>
+                <div className="col-md-4">
+                  <div className="about-capability">
+                    <i className="bi bi-check-circle-fill"></i>
+                    <span>
+                      <Link href="/solutions/enterprise-it">Enterprise IT</Link>
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
         <section className="py-5 bg-light">
           <div className="container py-4">
             <Reveal direction="up">

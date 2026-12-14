@@ -100,7 +100,12 @@ export default function WhatWeDoPage() {
   return (
     <>
       <main>
-        <section className="hero-section">
+        <section
+          className="hero-section"
+          style={{
+            backgroundImage: `linear-gradient(rgba(3,19,38,.78), rgba(3,19,38,.82)), url("https://cdn.prod.website-files.com/6408da47732708fc99764215/6475a03202da73a4229fe2aa_My%20project%20(4).jpg")`,
+          }}
+        >
           <div className="container">
             <Reveal direction="up">
               <span className="hero-subtitle">OUR EXPERTISE</span>

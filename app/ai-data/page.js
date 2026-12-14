@@ -98,7 +98,12 @@ export default function AIDataPage() {
   return (
     <>
       <main>
-        <section className="hero-section">
+        <section
+          className="hero-section"
+          style={{
+            backgroundImage: `linear-gradient(rgba(3,19,38,.78), rgba(3,19,38,.82)), url("https://cdn.prod.website-files.com/6408da47732708fc99764215/64759be184c07e8593ee5011_My%20project.jpg")`,
+          }}
+        >
           <div className="container">
             <Reveal direction="up">
               <p className="hero-subtitle">INTELLIGENCE. INNOVATION. IMPACT.</p>

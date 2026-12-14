@@ -50,7 +50,7 @@ export default function About() {
     <>
       <main>
         <InnerPageHero
-          eyebrow="About Velocis"
+          eyebrow="About Velocis Software Services"
           title="Driving Business Transformation Through Technology"
           description="We help enterprises navigate digital transformation through innovative technology, strategic expertise and reliable IT solutions."
         />

@@ -3,13 +3,13 @@ export default function InnerPageHero({
   eyebrow,
   title,
   description,
-  image = "/images/banner.svg",
+  image = "https://cdn.prod.website-files.com/6408da47732708fc99764215/64759ec6eeea08d13255da5a_My%20project%20(1).jpg",
 }) {
   return (
     <section
       className="inner-page-hero"
       style={{
-        backgroundImage: `linear-gradient(rgba(3,19,38,.78), rgba(3,19,38,.82)), url(${image})`,
+        backgroundImage: `linear-gradient(rgba(3,19,38,.78), rgba(3,19,38,.82)), url("${image}")`,
       }}
     >
       <div className="container">

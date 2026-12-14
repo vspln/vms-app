@@ -31,8 +31,8 @@ export default function Contact() {
     });
   };
   return (
-    <section className="py-5 bg-white border-top" id="contact">
-      <div className="container py-lg-4">
+    <section className="py-2 bg-white border-top" id="contact">
+      <div className="container py-lg-2">
         <div className="row g-5">
           <div className="col-lg-3 overflow-x-hidden">
             <Reveal direction="left">
